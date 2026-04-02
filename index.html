@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    body{
+        background-image:url("https://th.bing.com/th/id/OIP.Zxx4cZ-XPTVI6dSJx5EaMwHaKt?w=118&h=180&c=7&r=0&o=7&dpr=1.6&pid=1.7&rm=3");
+        background-size:contain;
+        background-position:left;
+        background-repeat:no-repeat;
+
+        height:80vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        }
+    
+   
+.form-container{
+    width:500px;
+    margin:50px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.btn-primary{
+    width:120px;
+}
+
+.btn-secondary{
+    width:120px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<div class="form-container">
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">First Name</label>
+<input type="text" class="form-control" placeholder="Enter first name">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Last Name</label>
+<input type="text" class="form-control" placeholder="Enter last name">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control" placeholder="Enter email">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Phone Number</label>
+<input type="text" class="form-control" placeholder="Enter phone number">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Gender</label>
+<select class="form-select">
+<option selected>Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Department</label>
+<select class="form-select">
+<option selected>Select Department</option>
+<option>CSE</option>
+<option>IT</option>
+<option>ECE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Address</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<div class="text-center">
+<button type="submit" class="btn btn-primary">Register</button>
+<button type="reset" class="btn btn-secondary">Clear</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+</body>
+</html>
